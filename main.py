@@ -1,0 +1,6 @@
+cc2_url = "https://docs.google.com/spreadsheets/d/1x0ThNqrIiYtTRmpYa03D0o9pg1VlfgrVETSblxWUWJ4/"
+adsa_url = "https://docs.google.com/spreadsheets/d/1OhawI8sLkgEv2PDeqf0SivL7vfgHur2hp4dGJIVsGPU/"
+eid = "E19842"
+password = "Derek@3017S"
+login_url = "https://staff.cuchd.in/Login.aspx"
+mark_attendance_url = "https://staff.cuchd.in/frmStudentAttendanceMultiple.aspx?type=etgkYfqBdH1fSfc255iYGw=="
